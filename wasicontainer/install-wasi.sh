@@ -8,7 +8,7 @@ WASI_SDK_VERSIONS=(
     35  # 3.16
 )
 # https://github.com/bytecodealliance/wasmtime/releases
-WASMTIME_VERSION="51.0.1"
+WASMTIME_VERSION="51.0.2"
 
 WASI_SDK_ROOT=/opt
 
